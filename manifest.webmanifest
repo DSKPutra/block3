@@ -1,0 +1,17 @@
+{
+  "name": "Block3",
+  "short_name": "Block3",
+  "description": "One-stop Web3 enabling untuk bisnis dan organisasi.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#080a09",
+  "theme_color": "#080a09",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
